@@ -1,6 +1,6 @@
 # OmniRoute skills for Claude Code
 
-A Claude Code plugin that bundles the 45 agent skills from
+A Claude Code plugin that bundles the 46 agent skills from
 [OmniRoute](https://github.com/cheaper-inference/OmniRoute) (`skills/` at commit `4681558d`, MIT).
 
 The skills teach Claude how to drive an OmniRoute gateway through its REST API
