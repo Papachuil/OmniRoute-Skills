@@ -1,0 +1,11 @@
+{
+  "name": "omniroute-skills",
+  "owner": { "name": "omniroute-claude-plugin" },
+  "plugins": [
+    {
+      "name": "omniroute",
+      "source": "./",
+      "description": "OmniRoute agent skills (45) for Claude Code."
+    }
+  ]
+}

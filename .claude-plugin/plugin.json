@@ -1,0 +1,9 @@
+{
+  "name": "omniroute",
+  "version": "0.1.0",
+  "description": "OmniRoute agent skills for Claude Code: drive a running OmniRoute AI gateway (providers, routing combos, compression, MCP, A2A, usage, budgets) via its REST API and CLI.",
+  "license": "MIT",
+  "homepage": "https://github.com/cheaper-inference/OmniRoute",
+  "repository": "https://github.com/cheaper-inference/OmniRoute",
+  "keywords": ["omniroute", "ai-gateway", "llm-routing", "skills"]
+}
