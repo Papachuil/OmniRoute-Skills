@@ -13,14 +13,14 @@ npm install -g omniroute && omniroute
 
 ## Install
 
-Push this folder to a GitHub repo, then in Claude Code:
+In Claude Code:
 
 ```
-/plugin marketplace add <owner>/<repo>
+/plugin marketplace add Papachuil/OmniRoute-Skills
 /plugin install omniroute@omniroute-skills
 ```
 
-Or from a local checkout: `/plugin marketplace add ./omniroute-claude-plugin`.
+Or from a local checkout: `/plugin marketplace add ./OmniRoute-Skills`.
 
 ## Notes
 
