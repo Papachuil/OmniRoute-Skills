@@ -88,7 +88,6 @@ Each manifest URL follows the pattern:
 
 | ID         | Name                         | Description                                                                                                          |
 | ---------- | ---------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| `ponytail` | Ponytail (Minimalism Ladder) | External agent skill (MIT). Pushes the simplest working solution: YAGNI, reuse, standard library before custom code. |
 
 ---
 
