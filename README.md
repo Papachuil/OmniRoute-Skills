@@ -1,6 +1,6 @@
 # OmniRoute skills for Claude Code
 
-A Claude Code plugin that bundles the 46 agent skills from
+A Claude Code plugin that bundles the 45 OmniRoute agent skills from
 [OmniRoute](https://github.com/cheaper-inference/OmniRoute) (`skills/` at commit `4681558d`, MIT).
 
 The skills teach Claude how to drive an OmniRoute gateway through its REST API
@@ -24,8 +24,6 @@ Or from a local checkout: `/plugin marketplace add ./omniroute-claude-plugin`.
 
 ## Notes
 
-- `skills/ponytail` is a third-party skill (github.com/DietrichGebert/ponytail, MIT)
-  that OmniRoute ships. It is not about OmniRoute and puts Claude in a persistent
-  "simplest solution" mode on coding tasks. Delete that folder if you don't want it.
+- OmniRoute also ships a third-party `ponytail` skill; it is left out of this plugin.
 - Skill files are generated upstream; to update, recopy `skills/` from OmniRoute.
 - `SKILLS-CATALOG.md` is OmniRoute's skills index.
